@@ -1,5 +1,7 @@
 # Vilyus Launcher
 
+> **Descargar APK (Debug):** [VilyusLauncher-debug.apk](./VilyusLauncher-debug.apk) (también disponible en la carpeta *Vilyus Launcher* de Google Drive).
+
 Launcher para Android (minSdk 33 / Android 13, targetSdk 36) con la interfaz **iOS 27.3.1 Liquid Glass**, calibrado para **Motorola Edge 60 Fusion** (`1220 × 2712`, 20:9, 120 Hz, cámara frontal centrada).
 
 ## Características incluidas
