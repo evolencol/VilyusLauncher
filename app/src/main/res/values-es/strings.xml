@@ -1,0 +1,177 @@
+<resources>
+    <string name="app_name">Vilyus Launcher</string>
+    <string name="notif_listener_label">Badges y Notificaciones Vilyus</string>
+    <string name="accessibility_service_label">Acciones Rápidas Vilyus</string>
+    <string name="accessibility_service_desc">Permite bloquear pantalla, abrir recientes, capturar pantalla y bajar notificaciones desde el Centro de Control iOS 27.</string>
+
+    <!-- Common -->
+    <string name="done">OK</string>
+    <string name="edit">Editar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="reset">Restablecer</string>
+    <string name="search">Buscar</string>
+    <string name="settings">Ajustes</string>
+    <string name="customize">Personalizar</string>
+    <string name="add_widget">Agregar widget</string>
+    <string name="edit_pages">Editar páginas</string>
+    <string name="undo">Deshacer</string>
+    <string name="redo">Rehacer</string>
+    <string name="back">Atrás</string>
+    <string name="open">Abrir</string>
+    <string name="allow">Permitir</string>
+    <string name="granted">Concedido</string>
+    <string name="continue_label">Continuar</string>
+    <string name="skip">Omitir</string>
+    <string name="close">Cerrar</string>
+    <string name="delete">Eliminar</string>
+    <string name="rename">Renombrar</string>
+    <string name="share">Compartir</string>
+    <string name="app_info">Información</string>
+    <string name="uninstall">Desinstalar</string>
+    <string name="remove_from_home">Quitar del inicio</string>
+    <string name="hide_app">Ocultar app</string>
+    <string name="lock_app">Bloquear con biometría</string>
+    <string name="unlock_app">Quitar bloqueo</string>
+    <string name="edit_home_screen">Editar pantalla de inicio</string>
+    <string name="create_folder">Mover a nueva carpeta</string>
+    <string name="folder_default_name">Carpeta</string>
+
+    <!-- App Library -->
+    <string name="app_library">Biblioteca de apps</string>
+    <string name="cat_suggestions">Sugerencias</string>
+    <string name="cat_recently_added">Recién agregadas</string>
+    <string name="cat_social">Social</string>
+    <string name="cat_entertainment">Entretenimiento</string>
+    <string name="cat_productivity">Productividad y finanzas</string>
+    <string name="cat_utilities">Utilidades</string>
+    <string name="cat_creativity">Creatividad</string>
+    <string name="cat_games">Juegos</string>
+    <string name="cat_shopping">Compras y comida</string>
+    <string name="cat_health">Salud y deporte</string>
+    <string name="cat_travel">Viajes</string>
+    <string name="cat_other">Otros</string>
+    <string name="cat_hidden">Ocultas</string>
+    <string name="hidden_locked_hint">Toca para desbloquear con huella o rostro</string>
+
+    <!-- Today View & Widgets -->
+    <string name="today_view">Vista Hoy</string>
+    <string name="widgets">Widgets</string>
+    <string name="widget_gallery">Galería de widgets</string>
+    <string name="widget_size_small">Pequeño (2×2)</string>
+    <string name="widget_size_medium">Mediano (4×2)</string>
+    <string name="widget_size_large">Grande (4×4)</string>
+    <string name="widget_size_xl">Extra grande (4×6)</string>
+    <string name="widget_clock">Reloj</string>
+    <string name="widget_weather">Clima</string>
+    <string name="widget_battery">Baterías</string>
+    <string name="widget_calendar">Calendario</string>
+    <string name="widget_music">Música</string>
+    <string name="widget_photos">Fotos</string>
+    <string name="widget_notes">Notas</string>
+    <string name="widget_smart_stack">Grupo inteligente</string>
+    <string name="widget_android_host">Widget nativo de Android</string>
+    <string name="no_events_today">No hay más eventos hoy</string>
+    <string name="not_playing">Sin reproducción</string>
+    <string name="device_charging">Cargando</string>
+    <string name="quick_note_hint">Toca para escribir una nota rápida…</string>
+
+    <!-- Spotlight -->
+    <string name="spotlight_placeholder">Buscar apps, contactos, web o cálculos…</string>
+    <string name="siri_suggestions">Sugerencias</string>
+    <string name="top_hits">Mejores resultados</string>
+    <string name="contacts">Contactos</string>
+    <string name="calculator">Calculadora</string>
+    <string name="search_web">Buscar en la web</string>
+    <string name="search_play_store">Buscar en Play Store</string>
+    <string name="recent_searches">Recientes</string>
+
+    <!-- Customize Sheet (iOS 27) -->
+    <string name="icon_style_default">Predet.</string>
+    <string name="icon_style_dark">Oscuro</string>
+    <string name="icon_style_clear">Cristal</string>
+    <string name="icon_style_tinted">Teñido</string>
+    <string name="icon_size_small">Pequeño</string>
+    <string name="icon_size_large">Grande</string>
+    <string name="liquid_glass">Liquid Glass</string>
+    <string name="ultraclear">Ultraclaro</string>
+    <string name="tinted">Teñido</string>
+    <string name="tint_color">Color del tinte</string>
+    <string name="tint_intensity">Intensidad</string>
+    <string name="wallpaper_dim">Oscurecer fondo</string>
+    <string name="wallpaper">Fondo de pantalla</string>
+
+    <!-- Control Center -->
+    <string name="control_center">Centro de Control</string>
+    <string name="cc_airplane">Avión</string>
+    <string name="cc_cellular">Datos</string>
+    <string name="cc_wifi">Wi-Fi</string>
+    <string name="cc_bluetooth">Bluetooth</string>
+    <string name="cc_rotation_lock">Rotación</string>
+    <string name="cc_focus">Enfoque</string>
+    <string name="cc_flashlight">Linterna</string>
+    <string name="cc_timer">Temp.</string>
+    <string name="cc_calculator">Calc.</string>
+    <string name="cc_camera">Cámara</string>
+    <string name="cc_screenshot">Captura</string>
+    <string name="cc_lock">Bloquear</string>
+    <string name="cc_dark_mode">Aspecto</string>
+    <string name="cc_low_power">Batería</string>
+    <string name="cc_brightness">Brillo</string>
+    <string name="cc_volume">Volumen</string>
+    <string name="cc_hotspot">Zona Wi-Fi</string>
+    <string name="cc_nfc">NFC</string>
+    <string name="cc_notifications">Panel</string>
+    <string name="cc_lock_screen">Bloqueo</string>
+
+    <!-- Lock Screen -->
+    <string name="slide_to_unlock">Desliza hacia arriba para abrir</string>
+    <string name="no_notifications">Sin notificaciones</string>
+    <string name="clear_all">Borrar</string>
+    <string name="notifications">Notificaciones</string>
+
+    <!-- Dynamic Island -->
+    <string name="dynamic_island">Dynamic Island</string>
+    <string name="island_overlay">Overlay flotante (Todo el sistema)</string>
+    <string name="island_in_app">Mostrar en el launcher</string>
+    <string name="island_charging">Cargando</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Apariencia y Liquid Glass</string>
+    <string name="settings_home_screen">Inicio y Biblioteca de apps</string>
+    <string name="settings_icons">Iconos e importador (.ZIP/PNG)</string>
+    <string name="settings_control_center">Centro de Control</string>
+    <string name="settings_dynamic_island">Dynamic Island</string>
+    <string name="settings_lock_screen">Pantalla de bloqueo</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_permissions">Permisos y accesos</string>
+    <string name="settings_backup">Respaldo y restablecer</string>
+    <string name="settings_about">Acerca de Vilyus Launcher</string>
+    <string name="import_icon_pack">Importar pack de iconos (.ZIP / PNG)</string>
+    <string name="clear_icon_pack">Quitar pack importado</string>
+    <string name="set_default_launcher">Establecer como launcher predet.</string>
+    <string name="onboarding_title">Bienvenido a Vilyus Launcher</string>
+    <string name="onboarding_subtitle">Experiencia iOS 27 Liquid Glass calibrada para Motorola Edge 60 Fusion</string>
+    <string name="request_all_runtime">Conceder todos los permisos</string>
+    <string name="start_using">Empezar a usar Vilyus</string>
+    <string name="perm_default_home">Launcher predeterminado</string>
+    <string name="perm_notifications">Acceso a notificaciones (Badges e Island)</string>
+    <string name="perm_overlay">Mostrar sobre otras apps (Dynamic Island)</string>
+    <string name="perm_write_settings">Modificar ajustes (Brillo real)</string>
+    <string name="perm_accessibility">Accesibilidad (Bloquear y acciones)</string>
+    <string name="perm_dnd">Acceso a No molestar</string>
+    <string name="perm_runtime_group">Ubicación, Calendario, Fotos, Contactos, Cámara y BT</string>
+    <string name="language_system">Idioma del sistema</string>
+    <string name="language_es">Español</string>
+    <string name="language_en">English</string>
+    <string name="show_badges">Globo de notificaciones</string>
+    <string name="show_search_pill">Botón Buscar en el inicio</string>
+    <string name="show_status_bar_ios">Barra de estado estilo iOS</string>
+    <string name="icon_pack_imported">Pack de iconos importado</string>
+    <string name="reset_layout">Restablecer pantalla de inicio</string>
+    <string name="layout_reset_done">Pantalla de inicio restablecida</string>
+    <string name="grid_columns">Columnas</string>
+    <string name="pages_manager">Administrar páginas</string>
+    <string name="preview_lock_screen">Vista previa Pantalla de bloqueo</string>
+    <string name="open_control_center">Abrir Centro de Control</string>
+</resources>
